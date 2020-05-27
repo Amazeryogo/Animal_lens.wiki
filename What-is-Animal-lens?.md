@@ -1,0 +1,8 @@
+So initially I had an idea to track numbers of endangered animals, but then I got an idea to make a bot which can talk and interact with people about the topic of animals. 
+### Why animals?
+Increasingly, animals are becoming endangered due to our human activities which destroy the environment. To create awareness just by a mix of Python and Text files was a big idea of mine for the past 2 years. Here a quote from my initial idea:
+
+As animals are disappearing rapidly there is likely that the next generation (the people who are going to be born in the next 30 years ) are not going to see the poison dart frogs or white rhino. we are the likely last generation to see the animals like the polar bears, lions, tigers just to name a few. they are likely to go extinct if we don’t do something for it. Now let me ask you a question what if you knew when is the likely extinction of a species. that’s what we are trying to make  animalens (animal lens )  an app that can track the live news on vulnerable animals.
+This can be done by the weather of the region, their vegetation rate, and the most important, extinction status. The animal lens can be used to teach children about animals and the need to protect them.  We are in a very critical stage if we don't do something fast our future generations won't see the animals we saw and the more important thing is that we may be the last of the human race if we don't act fast.
+
+This is the ideology behind the Animal lens.
